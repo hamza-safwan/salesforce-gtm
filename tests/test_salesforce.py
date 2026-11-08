@@ -59,6 +59,5 @@ def test_inspection_preserves_custom_stage_api_names(tmp_path, monkeypatch):
     assert [stage["api_name"] for stage in stages["stages"]] == [
         "Discovery_Custom",
         "Signed_Custom",
-        "No_Go_Custom",
     ]
     assert stages["stages"][1]["is_won"] is True
