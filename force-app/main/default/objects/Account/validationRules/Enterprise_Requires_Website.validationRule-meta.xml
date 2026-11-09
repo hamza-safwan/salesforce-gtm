@@ -4,6 +4,6 @@
     <active>false</active>
     <description>Activate only after baseline dirty data is loaded and evaluated.</description>
     <errorConditionFormula>AND(ISPICKVAL(Segment__c, "Enterprise"), ISBLANK(Website))</errorConditionFormula>
-    <errorDisplayField>Website</errorDisplayField>
+    //the Website is already there 
     <errorMessage>Enterprise Accounts require a Website.</errorMessage>
 </ValidationRule>
