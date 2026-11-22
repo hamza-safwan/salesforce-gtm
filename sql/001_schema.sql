@@ -1,5 +1,6 @@
 -- Preserve raw quality defects. Relationship constraints belong in detection,
 -- not in raw ingestion, where they would discard the evidence under investigation.
+
 CREATE SCHEMA raw;
 CREATE SCHEMA dq;
 CREATE SCHEMA analytics;
