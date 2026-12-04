@@ -38,4 +38,4 @@ def test_region_mapping(country, expected, rules):
 def test_stage_definitions_require_all_three_outcomes(stages):
     validate_stages(stages)
     with pytest.raises(ValueError, match="open stage"):
-        validate_stages({"stages": [s for s in stages["stages"] if s["is_closed"]]})
+        validate_stages({"stages": [s for s in stages["stages"]]})
